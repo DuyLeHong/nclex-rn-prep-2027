@@ -29,25 +29,42 @@
 {"@type":"Question","name":"Where can I download NCLEX RN Prep 2027?","acceptedAnswer":{"@type":"Answer","text":"On the App Store for iPhone and iPad: https://apps.apple.com/app/id1262956827"}}]}
 </script>
 <style>
-:root{--teal:#0fb5a6;--blue:#2563eb;--orange:#f97316;--ink:#0f172a;--mute:#475569;--card:rgba(255,255,255,.75)}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:linear-gradient(160deg,#e6fbf8 0%,#eef4ff 55%,#fff 100%);line-height:1.6}
-a{color:var(--blue)}h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.2}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header{display:flex;align-items:center;gap:12px;padding:18px 0}header img{width:40px;height:40px;border-radius:10px}header b{font-family:Outfit;font-size:20px}
-.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:30px 0 50px}
-.hero h1{font-size:clamp(32px,5vw,52px);margin:0 0 16px;background:linear-gradient(90deg,var(--teal),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p{font-size:18px;color:var(--mute)}
-.shot{width:100%;max-width:300px;border-radius:36px;box-shadow:0 30px 60px rgba(15,23,42,.2);justify-self:center}
-.btn{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff;text-decoration:none;padding:14px 22px;border-radius:14px;font-weight:600;font-size:17px}
-.btn svg{width:22px;height:22px;fill:#fff}.btn2{display:inline-block;margin-left:12px;padding:14px 20px;border-radius:14px;border:2px solid var(--teal);color:#0b766c;text-decoration:none;font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.card{background:var(--card);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:22px;box-shadow:0 8px 30px rgba(15,23,42,.06)}
-.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--mute)}
-section{padding:36px 0}.pill{display:inline-block;background:#fff3e8;color:#c2410c;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
-ol li,ul li{margin:6px 0}.langs a{display:inline-block;margin:4px 8px 4px 0}
-details{background:var(--card);border-radius:14px;padding:14px 18px;margin:10px 0}summary{font-weight:600;cursor:pointer}
-footer{padding:40px 0;color:var(--mute);font-size:14px;border-top:1px solid #e2e8f0;margin-top:40px}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.btn2{margin:12px 0 0}}
+:root{--teal:#0fb5a6;--blue:#2563eb;--ink:#0f172a;--mute:#475569;--line:#e2e8f0;--card:rgba(255,255,255,.82)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:linear-gradient(160deg,#e6fbf8 0%,#eef4ff 55%,#fff 100%) fixed;line-height:1.6}
+a{color:var(--blue)}h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.2;margin:0}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;gap:12px;padding:20px 0}
+header img{width:40px;height:40px;border-radius:10px}header b{font-family:Outfit,sans-serif;font-size:20px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:center;padding:24px 0 56px}
+.hero h1{font-size:clamp(32px,4.6vw,50px);margin:14px 0 18px;background:linear-gradient(90deg,var(--teal),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:18px;color:var(--mute);margin:0 0 26px;max-width:560px}
+.shot{width:100%;max-width:300px;aspect-ratio:440/956;object-fit:cover;object-position:top;border-radius:40px;box-shadow:0 30px 60px rgba(15,23,42,.18);margin:0 auto}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn,.btn2{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 22px;border-radius:14px;font-weight:600;font-size:16px;text-decoration:none;white-space:nowrap}
+.btn{background:#000;color:#fff}.btn svg{width:22px;height:22px;fill:#fff;flex:none}
+.btn2{border:2px solid var(--teal);color:#0b766c;background:rgba(255,255,255,.6)}
+.pill{display:inline-block;background:#fff3e8;color:#c2410c;border-radius:999px;padding:5px 14px;font-size:13px;font-weight:600}
+section{padding:44px 0}section>h2{font-size:28px;margin-bottom:10px}section>p{color:var(--mute);margin:0 0 22px;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:20px;padding:22px 24px;box-shadow:0 8px 30px rgba(15,23,42,.06)}
+.card h3{font-size:18px;margin-bottom:8px}.card p{margin:0;color:var(--mute);font-size:15px}
+.num{display:inline-flex;width:30px;height:30px;border-radius:9px;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--teal),var(--blue));color:#fff;font-weight:700;font-size:14px;margin-bottom:10px}
+.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.links a{display:block;background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:14px;padding:14px 18px;text-decoration:none;font-weight:500;box-shadow:0 4px 16px rgba(15,23,42,.05)}
+.links a:hover,.langs a:hover{border-color:var(--teal)}
+details{background:var(--card);border-radius:14px;padding:16px 20px;margin:0 0 12px;box-shadow:0 4px 16px rgba(15,23,42,.05)}
+summary{font-weight:600;cursor:pointer}details p{margin:10px 0 0;color:var(--mute)}
+.langs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
+.langs a{padding:8px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:15px}
+.cta-box{text-align:center;background:linear-gradient(135deg,#0fb5a6,#2563eb);color:#fff;border-radius:28px;padding:44px 24px}
+.cta-box h2{font-size:30px;margin-bottom:10px}.cta-box p{margin:0 0 24px;opacity:.9}
+footer{padding:36px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid var(--line);margin-top:24px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:12px}
+@media(max-width:900px){.grid,.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:minmax(0,1fr) 240px;gap:32px}}
+@media(max-width:680px){.hero{grid-template-columns:1fr;text-align:left}.shot{max-width:240px}.grid,.grid.four,.links{grid-template-columns:1fr}.ctas a{flex:1 1 100%}}
 </style>
 </head>
 <body>
@@ -58,8 +75,8 @@ footer{padding:40px 0;color:var(--mute);font-size:14px;border-top:1px solid #e2e
 <div>
 <span class="pill">2026 + 2023 NCSBN test plans</span>
 <h1>Pass the NCLEX-RN with practice built for the Next Generation NCLEX</h1>
-<p>Exam-style NGN questions, a rationale for every answer option and an adaptive simulator that behaves like the real exam. Made for nursing students, new graduates and internationally educated nurses.</p>
-<p><a class="btn" href="https://apps.apple.com/app/id1262956827" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-4zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>Download on the App Store</a><a class="btn2" href="https://nclex-rn-prep.pages.dev/practice/">Try practice questions online</a></p>
+<p class="lead">Exam-style NGN questions, a rationale for every answer option and an adaptive simulator that behaves like the real exam. Made for nursing students, new graduates and internationally educated nurses.</p>
+<div class="ctas"><a class="btn" href="https://apps.apple.com/app/id1262956827" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-4zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>Download on the App Store</a><a class="btn2" href="https://nclex-rn-prep.pages.dev/practice/">Try practice questions online</a></div>
 </div>
 <img class="shot" src="img/home-en.jpg" alt="NCLEX RN Prep 2027 home screen on iPhone showing readiness score" width="440" height="956">
 </div>
@@ -79,31 +96,13 @@ footer{padding:40px 0;color:var(--mute);font-size:14px;border-top:1px solid #e2e
 <section>
 <h2>The 8 Client Needs categories you will be tested on</h2>
 <p>The NCSBN test plan splits the NCLEX-RN into four main Client Needs groups and eight categories. The app scores you on each one so you know exactly where you stand.</p>
-<ol>
-<li><b>Management of Care</b>: delegation, prioritization, advocacy and legal duties.</li>
-<li><b>Safety and Infection Control</b>: standard and transmission-based precautions, fall and error prevention.</li>
-<li><b>Health Promotion and Maintenance</b>: growth and development, screening and health teaching.</li>
-<li><b>Psychosocial Integrity</b>: therapeutic communication, crisis care and mental health.</li>
-<li><b>Basic Care and Comfort</b>: mobility, nutrition, elimination and rest.</li>
-<li><b>Pharmacological and Parenteral Therapies</b>: medication safety, dosage calculation and IV therapy.</li>
-<li><b>Reduction of Risk Potential</b>: lab values, diagnostic tests and complications.</li>
-<li><b>Physiological Adaptation</b>: acute and chronic illness, fluid and electrolyte balance and emergencies.</li>
-</ol>
+<div class="grid four"><div class="card"><span class="num">1</span><h3>Management of Care</h3><p>Delegation, prioritization, advocacy and legal duties.</p></div><div class="card"><span class="num">2</span><h3>Safety and Infection Control</h3><p>Standard and transmission-based precautions, fall and error prevention.</p></div><div class="card"><span class="num">3</span><h3>Health Promotion and Maintenance</h3><p>Growth and development, screening and health teaching.</p></div><div class="card"><span class="num">4</span><h3>Psychosocial Integrity</h3><p>Therapeutic communication, crisis care and mental health.</p></div><div class="card"><span class="num">5</span><h3>Basic Care and Comfort</h3><p>Mobility, nutrition, elimination and rest.</p></div><div class="card"><span class="num">6</span><h3>Pharmacological and Parenteral Therapies</h3><p>Medication safety, dosage calculation and IV therapy.</p></div><div class="card"><span class="num">7</span><h3>Reduction of Risk Potential</h3><p>Lab values, diagnostic tests and complications.</p></div><div class="card"><span class="num">8</span><h3>Physiological Adaptation</h3><p>Acute and chronic illness, fluid and electrolyte balance and emergencies.</p></div></div>
 </section>
 
 <section>
 <h2>Study guides</h2>
-<p>Longer guides live on the official site of the app:</p>
-<ul>
-<li><a href="https://nclex-rn-prep.pages.dev/blog/nclex-rn-2026-test-plan/">The NCLEX-RN 2026 test plan: what changed</a></li>
-<li><a href="https://nclex-rn-prep.pages.dev/blog/next-generation-nclex-question-types/">Next Generation NCLEX question types explained</a></li>
-<li><a href="https://nclex-rn-prep.pages.dev/blog/nclex-rn-study-plan-12-weeks/">A 12-week NCLEX-RN study plan</a></li>
-<li><a href="https://nclex-rn-prep.pages.dev/blog/nclex-95-percent-confidence-rule/">How the NCLEX 95% confidence rule decides when the test ends</a></li>
-<li><a href="https://nclex-rn-prep.pages.dev/blog/nclex-prioritization-abc-maslow/">Prioritization questions: ABCs and Maslow</a></li>
-<li><a href="https://nclex-rn-prep.pages.dev/blog/nclex-test-day-checklist/">NCLEX test day checklist</a></li>
-<li><a href="https://nclex-rn-prep.pages.dev/practice/">Online NCLEX-RN practice questions</a></li>
-<li><a href="https://gist.github.com/DuyLeHong/4ee92520b6773c3645cc3067d93dfc40">NCLEX-RN 2026 test plan cheat sheet (gist)</a></li>
-</ul>
+<p>Longer guides live on the official site of the app.</p>
+<div class="links"><a href="https://nclex-rn-prep.pages.dev/blog/nclex-rn-2026-test-plan/">The NCLEX-RN 2026 test plan: what changed</a><a href="https://nclex-rn-prep.pages.dev/blog/next-generation-nclex-question-types/">Next Generation NCLEX question types explained</a><a href="https://nclex-rn-prep.pages.dev/blog/nclex-rn-study-plan-12-weeks/">A 12-week NCLEX-RN study plan</a><a href="https://nclex-rn-prep.pages.dev/blog/nclex-95-percent-confidence-rule/">How the NCLEX 95% confidence rule decides when the test ends</a><a href="https://nclex-rn-prep.pages.dev/blog/nclex-prioritization-abc-maslow/">Prioritization questions: ABCs and Maslow</a><a href="https://nclex-rn-prep.pages.dev/blog/nclex-test-day-checklist/">NCLEX test day checklist</a><a href="https://nclex-rn-prep.pages.dev/practice/">Online NCLEX-RN practice questions</a><a href="https://gist.github.com/DuyLeHong/4ee92520b6773c3645cc3067d93dfc40">NCLEX-RN 2026 test plan cheat sheet (gist)</a></div>
 </section>
 
 <section>
@@ -116,12 +115,12 @@ footer{padding:40px 0;color:var(--mute);font-size:14px;border-top:1px solid #e2e
 
 <section>
 <h2>Available in 11 languages</h2>
-<p class="langs"><a href="https://nclex-rn-prep.pages.dev/" hreflang="en">English</a><a href="https://nclex-rn-prep.pages.dev/es/" hreflang="es">Español</a><a href="https://nclex-rn-prep.pages.dev/pt-br/" hreflang="pt-BR">Português</a><a href="https://nclex-rn-prep.pages.dev/fr/" hreflang="fr">Français</a><a href="https://nclex-rn-prep.pages.dev/de/" hreflang="de">Deutsch</a><a href="https://nclex-rn-prep.pages.dev/ja/" hreflang="ja">日本語</a><a href="https://nclex-rn-prep.pages.dev/ko/" hreflang="ko">한국어</a><a href="https://nclex-rn-prep.pages.dev/zh-hans/" hreflang="zh-Hans">简体中文</a><a href="https://nclex-rn-prep.pages.dev/vi/" hreflang="vi">Tiếng Việt</a><a href="https://nclex-rn-prep.pages.dev/hi/" hreflang="hi">हिन्दी</a><a href="https://nclex-rn-prep.pages.dev/ar/" hreflang="ar">العربية</a></p>
-<p><a class="btn" href="https://apps.apple.com/app/id1262956827" rel="noopener">Get NCLEX RN Prep 2027 on the App Store</a></p>
+<div class="langs"><a href="https://nclex-rn-prep.pages.dev/" hreflang="en">English</a><a href="https://nclex-rn-prep.pages.dev/es/" hreflang="es">Español</a><a href="https://nclex-rn-prep.pages.dev/pt-br/" hreflang="pt-BR">Português</a><a href="https://nclex-rn-prep.pages.dev/fr/" hreflang="fr">Français</a><a href="https://nclex-rn-prep.pages.dev/de/" hreflang="de">Deutsch</a><a href="https://nclex-rn-prep.pages.dev/ja/" hreflang="ja">日本語</a><a href="https://nclex-rn-prep.pages.dev/ko/" hreflang="ko">한국어</a><a href="https://nclex-rn-prep.pages.dev/zh-hans/" hreflang="zh-Hans">简体中文</a><a href="https://nclex-rn-prep.pages.dev/vi/" hreflang="vi">Tiếng Việt</a><a href="https://nclex-rn-prep.pages.dev/hi/" hreflang="hi">हिन्दी</a><a href="https://nclex-rn-prep.pages.dev/ar/" hreflang="ar">العربية</a></div>
+<div class="cta-box"><h2>Start studying for the NCLEX-RN today</h2><p>NCLEX RN Prep 2027 for iPhone and iPad</p><a class="btn" href="https://apps.apple.com/app/id1262956827" rel="noopener">Download on the App Store</a></div>
 </section>
 
 <footer>
-<p><a href="https://nclex-rn-prep.pages.dev/">Official website</a> · <a href="https://nclex-rn-prep.pages.dev/support/">Support</a> · <a href="https://nclex-rn-prep.pages.dev/privacy/">Privacy policy</a> · <a href="https://apps.apple.com/app/id1262956827">App Store</a> · <a href="https://github.com/DuyLeHong/nclex-rn-prep-2027">GitHub</a></p>
+<nav><a href="https://nclex-rn-prep.pages.dev/">Official website</a><a href="https://nclex-rn-prep.pages.dev/support/">Support</a><a href="https://nclex-rn-prep.pages.dev/privacy/">Privacy policy</a><a href="https://apps.apple.com/app/id1262956827">App Store</a><a href="https://github.com/DuyLeHong/nclex-rn-prep-2027">GitHub</a></nav>
 <p>NCLEX® and NCLEX-RN® are registered trademarks of the National Council of State Boards of Nursing, Inc. (NCSBN). This app is not affiliated with or endorsed by NCSBN. It is a study aid and does not guarantee exam results.</p>
 </footer>
 </div>
