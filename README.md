@@ -11,6 +11,7 @@ Questions are mapped to the NCSBN test plans: the current 2026 plan and the 2023
 - 🌐 **Website:** https://nclex-rn-prep.pages.dev/
 - 📝 **Online practice questions:** https://nclex-rn-prep.pages.dev/practice/
 - 🔗 **Promo page:** https://duylehong.github.io/nclex-rn-prep-2027/
+- 📋 **Cheat sheet (gist):** https://gist.github.com/DuyLeHong/4ee92520b6773c3645cc3067d93dfc40
 
 ## Features
 
